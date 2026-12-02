@@ -1,2 +1,3 @@
-# OlaMundo
-Primeiro Repositorio Curso em Video
+# Olá Mundo
+
+Primeiro Repositorio Curso em Video das Aulas
